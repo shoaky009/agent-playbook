@@ -59,6 +59,16 @@ requirements and the project's constraints.
   Keep a cohesive operation together when splitting it would only add
   navigation.
 
+- Keep reusable data independent of any running instance. Scope runtime
+  state and live resources to the run, session, or component whose
+  lifetime they follow. Keep state changes and resource cleanup with that
+  owner. For example, two runs can share a task definition while each
+  tracks its own in-flight work and holds its own cancellation handle.
+
+- Give each fact one authoritative source. Route changes through that
+  source and derive other representations from it. If a derived value is
+  cached, make clear how it is refreshed or invalidated.
+
 - Use the caller's workflow and domain rules to identify what an operation
   acts on, the result it promises, and which state determines that result.
   Require a check or intermediate step only when skipping it would break
