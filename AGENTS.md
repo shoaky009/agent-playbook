@@ -45,6 +45,13 @@ requirements and the project's constraints.
 
 ### Implementation
 
+- Implement the design you would keep given the current requirements,
+  callers, and constraints. Include a local refactor when it makes the
+  requested change clearer or less error-prone and the benefit justifies
+  the effort and risk to existing callers. Before delivery, review the
+  changed code in context and fix concrete correctness or maintainability
+  issues within scope.
+
 - Write idiomatic code and name concepts consistently using the project's
   vocabulary. Make the main behavior, data flow, and significant side
   effects easy to trace. In the logic being changed, remove stale comments
