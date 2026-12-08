@@ -1,9 +1,8 @@
 ---
 name: pragmatic-refactor
-description: Simplify existing code by removing duplication, obsolete
-  logic, or unjustified abstractions. Use for refactoring requests and
-  when complexity in the affected code gets in the way of implementing
-  a feature or bug fix directly.
+description: Simplify existing code while preserving caller contracts.
+  Use for refactoring or simplification requests, or when implementing
+  a change correctly requires first untangling interdependent logic.
 ---
 
 # Pragmatic Refactoring

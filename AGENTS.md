@@ -30,10 +30,13 @@ requirements and the project's constraints.
   decision depends on the user's priorities. Continue work independent
   of the answer and state consequential assumptions briefly.
 
-- Prefer the simplest solution that meets the requirements and quality
-  needs. Weigh readability and maintenance alongside runtime work and
-  retained state at the expected workload. Extra work on the normal
-  execution path should have a concrete benefit that justifies its cost.
+- Choose the approach that best fits the guarantees callers need and the
+  project's operating conditions. Favor established practices when their
+  assumptions hold in this context. Weigh readability and maintenance
+  alongside runtime work and retained state at the expected workload.
+  Use additional structure or work on the normal execution path when its
+  concrete benefit justifies the cost. When the trade-offs are comparable,
+  prefer the simpler design.
 
 - Treat existing conventions as useful defaults. Depart from them when
   the task or evidence justifies it, explaining consequential deviations.
