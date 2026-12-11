@@ -57,10 +57,17 @@ requirements and the project's constraints.
 
 - Write idiomatic code and name concepts consistently using the project's
   vocabulary. Make the main behavior, data flow, and significant side
-  effects easy to trace. In the logic being changed, remove stale comments
-  and needless indirection. Remove a branch as redundant only when evidence
-  shows it is unreachable or its removal preserves observable behavior
-  across supported inputs and states.
+  effects easy to trace. Eliminate needless indirection in the logic being
+  changed. Remove a branch as redundant only when evidence shows it is
+  unreachable or its removal preserves observable behavior across
+  supported inputs and states.
+
+- Comment where names and code leave important context unclear, from a
+  type's domain role to an ordering constraint inside a function. Trust
+  maintainers to recognize conventions and trace routine internal details.
+  When an RFC or other specification supplies the missing context, cite
+  the relevant section. Revise comments as constraints change and remove
+  explanations that no longer apply.
 
 - Organize code so a maintainer can tell where a rule lives and what
   depends on it. Group decisions that change for the same reason and
@@ -115,6 +122,14 @@ requirements and the project's constraints.
   Update the guide when that guidance changes, including how to build or
   verify the project. Keep implementation details and explanations of
   non-obvious constraints alongside the code.
+
+- In workflow and design documents, describe the main stages, decisions,
+  outcomes, and underlying approach readers need. Update an existing
+  description when the workflow or approach it explains changes, even
+  if callers see the same behavior. Keep public interface references
+  such as API docs, CLI help, and configuration guides current and
+  usable on their own. Cover relevant inputs, defaults, preconditions,
+  results, side effects, and errors.
 
 - Write every human-facing artifact for its intended reader so it stands
   on its own. This applies to documentation, code comments, identifiers,
